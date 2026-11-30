@@ -1,0 +1,7 @@
+INDEX VERSION 1.4+/Users/shivkumar/Documents/FinanceExpenseTracker/.metadata/.plugins/org.eclipse.wst.jsdt.core/indexes
+1262059747.index
+1072084332.index
+4009289043.index
+762021456.index
+1141403570.index
+3444364697.index

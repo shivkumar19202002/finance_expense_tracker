@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="java.lang.Class">
+		<item key="replaceBarOpen" value="false"/>
+		<list key="findhistory">
+			<item value="out.println(&quot;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&quot;);"/>
+			<item value="+ transactions.size() + &quot; record(s)&lt;/span&gt;&quot;);"/>
+			<item value="for (Transaction t : transactions) {"/>
+			<item value="if (transactions.isEmpty()) {"/>
+			<item value="NumberFormat currency = NumberFormat.getCurrencyInstance("/>
+			<item value="if (!search.isEmpty())"/>
+			<item value="String search"/>
+			<item value="doGet"/>
+			<item value="reset"/>
+			<item value="List&lt;Transaction&gt; transactions =&#x0A;"/>
+			<item value="String type = request.getParameter(&quot;type&quot;);"/>
+			<item value="String type = request.getParameter(&quot;type&quot;);&#x0A;String fromDate = request.getParameter(&quot;fromDate&quot;);&#x0A;String toDate = request.getParameter(&quot;toDate&quot;);"/>
+			<item value="double balance = totalIncome - totalExpenses;"/>
+			<item value="doGet()"/>
+			<item value="doget()"/>
+		</list>
+	</section>
+</section>
